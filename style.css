@@ -1,0 +1,124 @@
+*{
+    margin: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    padding: 0px;
+}
+
+.heading h4{
+color: gold;
+text-align: center;
+font-family: cursive;
+font-size: 70px;
+display: inline-block;
+}
+.heading p{
+    color: gold;
+    font-size: 30px;
+    border: gold 5px solid;
+}
+.heading{
+    background-color:black;
+    /* border: white 20px solid; */
+    padding: 60px;
+    text-align: center;
+}
+.img{
+    margin-top: 10px;
+    border-radius: 35px;
+
+}
+.head{
+    border: black 5px solid;
+    
+}
+.head h3{
+    color: purple;
+    text-align: center;
+    font-size: 50px;
+}
+.head h4{
+    font-size: 90px;
+    text-align: center;
+    color:purple;
+    
+}
+
+.img2{
+    text-align:right;
+    width: 10px;
+}
+.body p{
+    font-size: 30px;
+    color:black;
+}                                   
+.body span{
+    text-align: center;
+    font-size: 50px;
+}
+.body ul{
+    color:gray;
+    font-size: 25px;
+    margin: 30px;
+}
+.discount h3{
+    color:white;
+    background-color: red;
+    border: red 1px solid;
+}
+.canceled h3{
+    color: black;
+}
+.price{
+    text-align: center;
+    font-size: 35px;
+    color: white;
+    background-color: black;
+}
+.time{
+    color: white;
+    background-color: green;
+    font-size: 30px;
+}
+.g{
+    color: red;
+    font-size: 45px;
+    text-align: center;
+}
+.oppo{
+    color: red;
+}
+.under{
+    font-size: 25px;
+    color:black;
+}
+.under p{
+    font-size: 35px;
+}
+.G{
+    color: red;
+    text-align: center;
+    font-size: 40px;
+    font-family:cursive;
+}
+.popo{
+    color: gold;
+}
+.prop{
+    color: blueviolet;
+}
+.ip{
+    color: grey;
+    background-color: black;
+    text-align: center;
+    padding: 50px;
+}
+.ip p{
+    font-size: 40px;
+}
+.pp p{
+    background-color: black;
+    color:gold;
+}
+.pp{
+    background-color: black;
+}
